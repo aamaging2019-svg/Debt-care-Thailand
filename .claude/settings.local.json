@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --app --no-tailwind --no-eslint --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(which node *)",
+      "Read(//Users/kittipong.k/.nvm/versions/**)",
+      "Read(//Users/kittipong.k/.volta/**)",
+      "Read(//Users/kittipong.k/**)",
+      "Bash(/Users/kittipong.k/Library/Caches/com.openai.codex/org.sparkle-project.Sparkle/Installation/LCwjnH6jR/degQkjVTW/Codex.app/Contents/Resources/cua_node/bin/node --version)",
+      "Bash(/Users/kittipong.k/Library/Caches/com.openai.codex/org.sparkle-project.Sparkle/Installation/LCwjnH6jR/degQkjVTW/Codex.app/Contents/Resources/cua_node/bin/npm --version)"
+    ]
+  }
+}
